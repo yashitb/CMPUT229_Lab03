@@ -1,0 +1,23 @@
+Miss, no valid block with tag 101001000000010001011 (offset: 236) found in set 5. Replacing block 0 (had tag 000000000000000000000).
+Miss, no valid block with tag 101001000000010001101 (offset: 236) found in set 5. Replacing block 1 (had tag 000000000000000000000).
+Miss, no valid block with tag 001001010011001100111 (offset: 12) found in set 0. Replacing block 0 (had tag 000000000000000000000).
+Miss, no valid block with tag 001001010011001100110 (offset: 12) found in set 0. Replacing block 1 (had tag 000000000000000000000).
+Hit, valid block 0 with tag 101001000000010001011 (offset: 236) found in set 5.
+Hit, valid block 0 with tag 001001010011001100111 (offset: 12) found in set 0.
+Hit, valid block 1 with tag 001001010011001100110 (offset: 12) found in set 0.
+Hit, valid block 1 with tag 101001000000010001101 (offset: 236) found in set 5.
+Hit, valid block 0 with tag 001001010011001100111 (offset: 12) found in set 0.
+Hit, valid block 1 with tag 101001000000010001101 (offset: 236) found in set 5.
+Hit, valid block 0 with tag 101001000000010001011 (offset: 236) found in set 5.
+Hit, valid block 1 with tag 001001010011001100110 (offset: 12) found in set 0.
+Miss, no valid block with tag 101001000000010001010 (offset: 236) found in set 5. Replacing block 1 (had tag 101001000000010001101). Writing back block 1.
+Miss, no valid block with tag 101001000000010001100 (offset: 236) found in set 5. Replacing block 0 (had tag 101001000000010001011). Writing back block 0.
+Miss, no valid block with tag 101001000000010001110 (offset: 236) found in set 5. Replacing block 1 (had tag 101001000000010001010). Writing back block 1.
+Miss, no valid block with tag 101001000000010010000 (offset: 236) found in set 5. Replacing block 0 (had tag 101001000000010001100). Writing back block 0.
+Hit, valid block 1 with tag 101001000000010001110 (offset: 236) found in set 5.
+Hit, valid block 0 with tag 101001000000010010000 (offset: 236) found in set 5.
+Hit, valid block 1 with tag 001001010011001100110 (offset: 12) found in set 0.
+Hit, valid block 0 with tag 001001010011001100111 (offset: 12) found in set 0.
+Number of hits: 12
+Number of misses: 8
+Hit rate: 60.000004%

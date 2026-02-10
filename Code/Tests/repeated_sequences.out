@@ -1,0 +1,503 @@
+Miss, no valid block with tag 1000100111001111010001 (offset: 0) found in set 63. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1000100111001111010001 (offset: 4) found in set 63.
+Hit, valid block 0 with tag 1000100111001111010001 (offset: 8) found in set 63.
+Hit, valid block 0 with tag 1000100111001111010001 (offset: 12) found in set 63.
+Miss, no valid block with tag 1000100111001111010010 (offset: 0) found in set 0. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1000100111001111010001 (offset: 0) found in set 63.
+Hit, valid block 0 with tag 1000100111001111010001 (offset: 4) found in set 63.
+Hit, valid block 0 with tag 1000100111001111010001 (offset: 8) found in set 63.
+Hit, valid block 0 with tag 1000100111001111010001 (offset: 12) found in set 63.
+Hit, valid block 0 with tag 1000100111001111010010 (offset: 0) found in set 0.
+Miss, no valid block with tag 1001100110101011011101 (offset: 12) found in set 12. Replacing block 0 (had tag 0000000000000000000000).
+Miss, no valid block with tag 1001100110101011011101 (offset: 0) found in set 13. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1001100110101011011101 (offset: 4) found in set 13.
+Hit, valid block 0 with tag 1001100110101011011101 (offset: 8) found in set 13.
+Hit, valid block 0 with tag 1001100110101011011101 (offset: 12) found in set 13.
+Hit, valid block 0 with tag 1001100110101011011101 (offset: 12) found in set 12.
+Hit, valid block 0 with tag 1001100110101011011101 (offset: 0) found in set 13.
+Hit, valid block 0 with tag 1001100110101011011101 (offset: 4) found in set 13.
+Hit, valid block 0 with tag 1001100110101011011101 (offset: 8) found in set 13.
+Hit, valid block 0 with tag 1001100110101011011101 (offset: 12) found in set 13.
+Miss, no valid block with tag 0111010111001110000111 (offset: 8) found in set 43. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0111010111001110000111 (offset: 12) found in set 43.
+Miss, no valid block with tag 0111010111001110000111 (offset: 0) found in set 44. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0111010111001110000111 (offset: 4) found in set 44.
+Hit, valid block 0 with tag 0111010111001110000111 (offset: 8) found in set 44.
+Hit, valid block 0 with tag 0111010111001110000111 (offset: 8) found in set 43.
+Hit, valid block 0 with tag 0111010111001110000111 (offset: 12) found in set 43.
+Hit, valid block 0 with tag 0111010111001110000111 (offset: 0) found in set 44.
+Hit, valid block 0 with tag 0111010111001110000111 (offset: 4) found in set 44.
+Hit, valid block 0 with tag 0111010111001110000111 (offset: 8) found in set 44.
+Miss, no valid block with tag 1000000111000011010100 (offset: 12) found in set 50. Replacing block 0 (had tag 0000000000000000000000).
+Miss, no valid block with tag 1000000111000011010100 (offset: 0) found in set 51. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1000000111000011010100 (offset: 4) found in set 51.
+Hit, valid block 0 with tag 1000000111000011010100 (offset: 8) found in set 51.
+Hit, valid block 0 with tag 1000000111000011010100 (offset: 12) found in set 51.
+Hit, valid block 0 with tag 1000000111000011010100 (offset: 12) found in set 50.
+Hit, valid block 0 with tag 1000000111000011010100 (offset: 0) found in set 51.
+Hit, valid block 0 with tag 1000000111000011010100 (offset: 4) found in set 51.
+Hit, valid block 0 with tag 1000000111000011010100 (offset: 8) found in set 51.
+Hit, valid block 0 with tag 1000000111000011010100 (offset: 12) found in set 51.
+Miss, no valid block with tag 0111011100110011011011 (offset: 12) found in set 56. Replacing block 0 (had tag 0000000000000000000000).
+Miss, no valid block with tag 0111011100110011011011 (offset: 0) found in set 57. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0111011100110011011011 (offset: 4) found in set 57.
+Hit, valid block 0 with tag 0111011100110011011011 (offset: 8) found in set 57.
+Hit, valid block 0 with tag 0111011100110011011011 (offset: 12) found in set 57.
+Hit, valid block 0 with tag 0111011100110011011011 (offset: 12) found in set 56.
+Hit, valid block 0 with tag 0111011100110011011011 (offset: 0) found in set 57.
+Hit, valid block 0 with tag 0111011100110011011011 (offset: 4) found in set 57.
+Hit, valid block 0 with tag 0111011100110011011011 (offset: 8) found in set 57.
+Hit, valid block 0 with tag 0111011100110011011011 (offset: 12) found in set 57.
+Miss, no valid block with tag 0101000110100100110110 (offset: 12) found in set 13. Replacing block 1 (had tag 0000000000000000000000).
+Miss, no valid block with tag 0101000110100100110110 (offset: 0) found in set 14. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0101000110100100110110 (offset: 4) found in set 14.
+Hit, valid block 0 with tag 0101000110100100110110 (offset: 8) found in set 14.
+Hit, valid block 0 with tag 0101000110100100110110 (offset: 12) found in set 14.
+Hit, valid block 1 with tag 0101000110100100110110 (offset: 12) found in set 13.
+Hit, valid block 0 with tag 0101000110100100110110 (offset: 0) found in set 14.
+Hit, valid block 0 with tag 0101000110100100110110 (offset: 4) found in set 14.
+Hit, valid block 0 with tag 0101000110100100110110 (offset: 8) found in set 14.
+Hit, valid block 0 with tag 0101000110100100110110 (offset: 12) found in set 14.
+Miss, no valid block with tag 0111101100100111111100 (offset: 4) found in set 17. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0111101100100111111100 (offset: 8) found in set 17.
+Hit, valid block 0 with tag 0111101100100111111100 (offset: 12) found in set 17.
+Miss, no valid block with tag 0111101100100111111100 (offset: 0) found in set 18. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0111101100100111111100 (offset: 4) found in set 18.
+Hit, valid block 0 with tag 0111101100100111111100 (offset: 4) found in set 17.
+Hit, valid block 0 with tag 0111101100100111111100 (offset: 8) found in set 17.
+Hit, valid block 0 with tag 0111101100100111111100 (offset: 12) found in set 17.
+Hit, valid block 0 with tag 0111101100100111111100 (offset: 0) found in set 18.
+Hit, valid block 0 with tag 0111101100100111111100 (offset: 4) found in set 18.
+Miss, no valid block with tag 0001010000110111110011 (offset: 8) found in set 61. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0001010000110111110011 (offset: 12) found in set 61.
+Miss, no valid block with tag 0001010000110111110011 (offset: 0) found in set 62. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0001010000110111110011 (offset: 4) found in set 62.
+Hit, valid block 0 with tag 0001010000110111110011 (offset: 8) found in set 62.
+Hit, valid block 0 with tag 0001010000110111110011 (offset: 8) found in set 61.
+Hit, valid block 0 with tag 0001010000110111110011 (offset: 12) found in set 61.
+Hit, valid block 0 with tag 0001010000110111110011 (offset: 0) found in set 62.
+Hit, valid block 0 with tag 0001010000110111110011 (offset: 4) found in set 62.
+Hit, valid block 0 with tag 0001010000110111110011 (offset: 8) found in set 62.
+Miss, no valid block with tag 0110000111100110101111 (offset: 12) found in set 30. Replacing block 0 (had tag 0000000000000000000000).
+Miss, no valid block with tag 0110000111100110101111 (offset: 0) found in set 31. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0110000111100110101111 (offset: 4) found in set 31.
+Hit, valid block 0 with tag 0110000111100110101111 (offset: 8) found in set 31.
+Hit, valid block 0 with tag 0110000111100110101111 (offset: 12) found in set 31.
+Hit, valid block 0 with tag 0110000111100110101111 (offset: 12) found in set 30.
+Hit, valid block 0 with tag 0110000111100110101111 (offset: 0) found in set 31.
+Hit, valid block 0 with tag 0110000111100110101111 (offset: 4) found in set 31.
+Hit, valid block 0 with tag 0110000111100110101111 (offset: 8) found in set 31.
+Hit, valid block 0 with tag 0110000111100110101111 (offset: 12) found in set 31.
+Miss, no valid block with tag 0000001111110110110101 (offset: 8) found in set 28. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0000001111110110110101 (offset: 12) found in set 28.
+Miss, no valid block with tag 0000001111110110110101 (offset: 0) found in set 29. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0000001111110110110101 (offset: 4) found in set 29.
+Hit, valid block 0 with tag 0000001111110110110101 (offset: 8) found in set 29.
+Hit, valid block 0 with tag 0000001111110110110101 (offset: 8) found in set 28.
+Hit, valid block 0 with tag 0000001111110110110101 (offset: 12) found in set 28.
+Hit, valid block 0 with tag 0000001111110110110101 (offset: 0) found in set 29.
+Hit, valid block 0 with tag 0000001111110110110101 (offset: 4) found in set 29.
+Hit, valid block 0 with tag 0000001111110110110101 (offset: 8) found in set 29.
+Miss, no valid block with tag 1101110000011101100101 (offset: 8) found in set 1. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1101110000011101100101 (offset: 12) found in set 1.
+Miss, no valid block with tag 1101110000011101100101 (offset: 0) found in set 2. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1101110000011101100101 (offset: 4) found in set 2.
+Hit, valid block 0 with tag 1101110000011101100101 (offset: 8) found in set 2.
+Hit, valid block 0 with tag 1101110000011101100101 (offset: 8) found in set 1.
+Hit, valid block 0 with tag 1101110000011101100101 (offset: 12) found in set 1.
+Hit, valid block 0 with tag 1101110000011101100101 (offset: 0) found in set 2.
+Hit, valid block 0 with tag 1101110000011101100101 (offset: 4) found in set 2.
+Hit, valid block 0 with tag 1101110000011101100101 (offset: 8) found in set 2.
+Miss, no valid block with tag 1010010100011100101010 (offset: 12) found in set 57. Replacing block 1 (had tag 0000000000000000000000).
+Miss, no valid block with tag 1010010100011100101010 (offset: 0) found in set 58. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1010010100011100101010 (offset: 4) found in set 58.
+Hit, valid block 0 with tag 1010010100011100101010 (offset: 8) found in set 58.
+Hit, valid block 0 with tag 1010010100011100101010 (offset: 12) found in set 58.
+Hit, valid block 1 with tag 1010010100011100101010 (offset: 12) found in set 57.
+Hit, valid block 0 with tag 1010010100011100101010 (offset: 0) found in set 58.
+Hit, valid block 0 with tag 1010010100011100101010 (offset: 4) found in set 58.
+Hit, valid block 0 with tag 1010010100011100101010 (offset: 8) found in set 58.
+Hit, valid block 0 with tag 1010010100011100101010 (offset: 12) found in set 58.
+Miss, no valid block with tag 1100100111111110001011 (offset: 12) found in set 12. Replacing block 1 (had tag 0000000000000000000000).
+Miss, no valid block with tag 1100100111111110001011 (offset: 0) found in set 13. Replacing block 0 (had tag 1001100110101011011101). Writing back block 0.
+Hit, valid block 0 with tag 1100100111111110001011 (offset: 4) found in set 13.
+Hit, valid block 0 with tag 1100100111111110001011 (offset: 8) found in set 13.
+Hit, valid block 0 with tag 1100100111111110001011 (offset: 12) found in set 13.
+Hit, valid block 1 with tag 1100100111111110001011 (offset: 12) found in set 12.
+Hit, valid block 0 with tag 1100100111111110001011 (offset: 0) found in set 13.
+Hit, valid block 0 with tag 1100100111111110001011 (offset: 4) found in set 13.
+Hit, valid block 0 with tag 1100100111111110001011 (offset: 8) found in set 13.
+Hit, valid block 0 with tag 1100100111111110001011 (offset: 12) found in set 13.
+Miss, no valid block with tag 1001001000100111100101 (offset: 8) found in set 1. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 1001001000100111100101 (offset: 12) found in set 1.
+Miss, no valid block with tag 1001001000100111100101 (offset: 0) found in set 2. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 1001001000100111100101 (offset: 4) found in set 2.
+Hit, valid block 1 with tag 1001001000100111100101 (offset: 8) found in set 2.
+Hit, valid block 1 with tag 1001001000100111100101 (offset: 8) found in set 1.
+Hit, valid block 1 with tag 1001001000100111100101 (offset: 12) found in set 1.
+Hit, valid block 1 with tag 1001001000100111100101 (offset: 0) found in set 2.
+Hit, valid block 1 with tag 1001001000100111100101 (offset: 4) found in set 2.
+Hit, valid block 1 with tag 1001001000100111100101 (offset: 8) found in set 2.
+Miss, no valid block with tag 0111111111000010000010 (offset: 4) found in set 1. Replacing block 0 (had tag 1101110000011101100101). Writing back block 0.
+Hit, valid block 0 with tag 0111111111000010000010 (offset: 8) found in set 1.
+Hit, valid block 0 with tag 0111111111000010000010 (offset: 12) found in set 1.
+Miss, no valid block with tag 0111111111000010000010 (offset: 0) found in set 2. Replacing block 0 (had tag 1101110000011101100101). Writing back block 0.
+Hit, valid block 0 with tag 0111111111000010000010 (offset: 4) found in set 2.
+Hit, valid block 0 with tag 0111111111000010000010 (offset: 4) found in set 1.
+Hit, valid block 0 with tag 0111111111000010000010 (offset: 8) found in set 1.
+Hit, valid block 0 with tag 0111111111000010000010 (offset: 12) found in set 1.
+Hit, valid block 0 with tag 0111111111000010000010 (offset: 0) found in set 2.
+Hit, valid block 0 with tag 0111111111000010000010 (offset: 4) found in set 2.
+Miss, no valid block with tag 0001100011101011111111 (offset: 0) found in set 0. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 0001100011101011111111 (offset: 4) found in set 0.
+Hit, valid block 1 with tag 0001100011101011111111 (offset: 8) found in set 0.
+Hit, valid block 1 with tag 0001100011101011111111 (offset: 12) found in set 0.
+Miss, no valid block with tag 0001100011101011111111 (offset: 0) found in set 1. Replacing block 1 (had tag 1001001000100111100101). Writing back block 1.
+Hit, valid block 1 with tag 0001100011101011111111 (offset: 0) found in set 0.
+Hit, valid block 1 with tag 0001100011101011111111 (offset: 4) found in set 0.
+Hit, valid block 1 with tag 0001100011101011111111 (offset: 8) found in set 0.
+Hit, valid block 1 with tag 0001100011101011111111 (offset: 12) found in set 0.
+Hit, valid block 1 with tag 0001100011101011111111 (offset: 0) found in set 1.
+Miss, no valid block with tag 0010111100001101110100 (offset: 8) found in set 1. Replacing block 0 (had tag 0111111111000010000010). Writing back block 0.
+Hit, valid block 0 with tag 0010111100001101110100 (offset: 12) found in set 1.
+Miss, no valid block with tag 0010111100001101110100 (offset: 0) found in set 2. Replacing block 1 (had tag 1001001000100111100101).
+Hit, valid block 1 with tag 0010111100001101110100 (offset: 4) found in set 2.
+Hit, valid block 1 with tag 0010111100001101110100 (offset: 8) found in set 2.
+Hit, valid block 0 with tag 0010111100001101110100 (offset: 8) found in set 1.
+Hit, valid block 0 with tag 0010111100001101110100 (offset: 12) found in set 1.
+Hit, valid block 1 with tag 0010111100001101110100 (offset: 0) found in set 2.
+Hit, valid block 1 with tag 0010111100001101110100 (offset: 4) found in set 2.
+Hit, valid block 1 with tag 0010111100001101110100 (offset: 8) found in set 2.
+Miss, no valid block with tag 1111101011010110001010 (offset: 12) found in set 45. Replacing block 0 (had tag 0000000000000000000000).
+Miss, no valid block with tag 1111101011010110001010 (offset: 0) found in set 46. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1111101011010110001010 (offset: 4) found in set 46.
+Hit, valid block 0 with tag 1111101011010110001010 (offset: 8) found in set 46.
+Hit, valid block 0 with tag 1111101011010110001010 (offset: 12) found in set 46.
+Hit, valid block 0 with tag 1111101011010110001010 (offset: 12) found in set 45.
+Hit, valid block 0 with tag 1111101011010110001010 (offset: 0) found in set 46.
+Hit, valid block 0 with tag 1111101011010110001010 (offset: 4) found in set 46.
+Hit, valid block 0 with tag 1111101011010110001010 (offset: 8) found in set 46.
+Hit, valid block 0 with tag 1111101011010110001010 (offset: 12) found in set 46.
+Miss, no valid block with tag 0111100100000000100100 (offset: 0) found in set 47. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0111100100000000100100 (offset: 4) found in set 47.
+Hit, valid block 0 with tag 0111100100000000100100 (offset: 8) found in set 47.
+Hit, valid block 0 with tag 0111100100000000100100 (offset: 12) found in set 47.
+Miss, no valid block with tag 0111100100000000100100 (offset: 0) found in set 48. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0111100100000000100100 (offset: 0) found in set 47.
+Hit, valid block 0 with tag 0111100100000000100100 (offset: 4) found in set 47.
+Hit, valid block 0 with tag 0111100100000000100100 (offset: 8) found in set 47.
+Hit, valid block 0 with tag 0111100100000000100100 (offset: 12) found in set 47.
+Hit, valid block 0 with tag 0111100100000000100100 (offset: 0) found in set 48.
+Miss, no valid block with tag 0100110101010110010011 (offset: 8) found in set 27. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0100110101010110010011 (offset: 12) found in set 27.
+Miss, no valid block with tag 0100110101010110010011 (offset: 0) found in set 28. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 0100110101010110010011 (offset: 4) found in set 28.
+Hit, valid block 1 with tag 0100110101010110010011 (offset: 8) found in set 28.
+Hit, valid block 0 with tag 0100110101010110010011 (offset: 8) found in set 27.
+Hit, valid block 0 with tag 0100110101010110010011 (offset: 12) found in set 27.
+Hit, valid block 1 with tag 0100110101010110010011 (offset: 0) found in set 28.
+Hit, valid block 1 with tag 0100110101010110010011 (offset: 4) found in set 28.
+Hit, valid block 1 with tag 0100110101010110010011 (offset: 8) found in set 28.
+Miss, no valid block with tag 1100100101110010011000 (offset: 12) found in set 19. Replacing block 0 (had tag 0000000000000000000000).
+Miss, no valid block with tag 1100100101110010011000 (offset: 0) found in set 20. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1100100101110010011000 (offset: 4) found in set 20.
+Hit, valid block 0 with tag 1100100101110010011000 (offset: 8) found in set 20.
+Hit, valid block 0 with tag 1100100101110010011000 (offset: 12) found in set 20.
+Hit, valid block 0 with tag 1100100101110010011000 (offset: 12) found in set 19.
+Hit, valid block 0 with tag 1100100101110010011000 (offset: 0) found in set 20.
+Hit, valid block 0 with tag 1100100101110010011000 (offset: 4) found in set 20.
+Hit, valid block 0 with tag 1100100101110010011000 (offset: 8) found in set 20.
+Hit, valid block 0 with tag 1100100101110010011000 (offset: 12) found in set 20.
+Miss, no valid block with tag 1001010000100000100101 (offset: 4) found in set 17. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 1001010000100000100101 (offset: 8) found in set 17.
+Hit, valid block 1 with tag 1001010000100000100101 (offset: 12) found in set 17.
+Miss, no valid block with tag 1001010000100000100101 (offset: 0) found in set 18. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 1001010000100000100101 (offset: 4) found in set 18.
+Hit, valid block 1 with tag 1001010000100000100101 (offset: 4) found in set 17.
+Hit, valid block 1 with tag 1001010000100000100101 (offset: 8) found in set 17.
+Hit, valid block 1 with tag 1001010000100000100101 (offset: 12) found in set 17.
+Hit, valid block 1 with tag 1001010000100000100101 (offset: 0) found in set 18.
+Hit, valid block 1 with tag 1001010000100000100101 (offset: 4) found in set 18.
+Miss, no valid block with tag 1111001010011110000000 (offset: 12) found in set 62. Replacing block 1 (had tag 0000000000000000000000).
+Miss, no valid block with tag 1111001010011110000000 (offset: 0) found in set 63. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 1111001010011110000000 (offset: 4) found in set 63.
+Hit, valid block 1 with tag 1111001010011110000000 (offset: 8) found in set 63.
+Hit, valid block 1 with tag 1111001010011110000000 (offset: 12) found in set 63.
+Hit, valid block 1 with tag 1111001010011110000000 (offset: 12) found in set 62.
+Hit, valid block 1 with tag 1111001010011110000000 (offset: 0) found in set 63.
+Hit, valid block 1 with tag 1111001010011110000000 (offset: 4) found in set 63.
+Hit, valid block 1 with tag 1111001010011110000000 (offset: 8) found in set 63.
+Hit, valid block 1 with tag 1111001010011110000000 (offset: 12) found in set 63.
+Miss, no valid block with tag 0111110011100101111011 (offset: 8) found in set 46. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 0111110011100101111011 (offset: 12) found in set 46.
+Miss, no valid block with tag 0111110011100101111011 (offset: 0) found in set 47. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 0111110011100101111011 (offset: 4) found in set 47.
+Hit, valid block 1 with tag 0111110011100101111011 (offset: 8) found in set 47.
+Hit, valid block 1 with tag 0111110011100101111011 (offset: 8) found in set 46.
+Hit, valid block 1 with tag 0111110011100101111011 (offset: 12) found in set 46.
+Hit, valid block 1 with tag 0111110011100101111011 (offset: 0) found in set 47.
+Hit, valid block 1 with tag 0111110011100101111011 (offset: 4) found in set 47.
+Hit, valid block 1 with tag 0111110011100101111011 (offset: 8) found in set 47.
+Miss, no valid block with tag 1011101001101011011101 (offset: 12) found in set 57. Replacing block 0 (had tag 0111011100110011011011). Writing back block 0.
+Miss, no valid block with tag 1011101001101011011101 (offset: 0) found in set 58. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 1011101001101011011101 (offset: 4) found in set 58.
+Hit, valid block 1 with tag 1011101001101011011101 (offset: 8) found in set 58.
+Hit, valid block 1 with tag 1011101001101011011101 (offset: 12) found in set 58.
+Hit, valid block 0 with tag 1011101001101011011101 (offset: 12) found in set 57.
+Hit, valid block 1 with tag 1011101001101011011101 (offset: 0) found in set 58.
+Hit, valid block 1 with tag 1011101001101011011101 (offset: 4) found in set 58.
+Hit, valid block 1 with tag 1011101001101011011101 (offset: 8) found in set 58.
+Hit, valid block 1 with tag 1011101001101011011101 (offset: 12) found in set 58.
+Miss, no valid block with tag 0111101100111010111011 (offset: 8) found in set 58. Replacing block 0 (had tag 1010010100011100101010). Writing back block 0.
+Hit, valid block 0 with tag 0111101100111010111011 (offset: 12) found in set 58.
+Miss, no valid block with tag 0111101100111010111011 (offset: 0) found in set 59. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0111101100111010111011 (offset: 4) found in set 59.
+Hit, valid block 0 with tag 0111101100111010111011 (offset: 8) found in set 59.
+Hit, valid block 0 with tag 0111101100111010111011 (offset: 8) found in set 58.
+Hit, valid block 0 with tag 0111101100111010111011 (offset: 12) found in set 58.
+Hit, valid block 0 with tag 0111101100111010111011 (offset: 0) found in set 59.
+Hit, valid block 0 with tag 0111101100111010111011 (offset: 4) found in set 59.
+Hit, valid block 0 with tag 0111101100111010111011 (offset: 8) found in set 59.
+Miss, no valid block with tag 0100001011101011111101 (offset: 12) found in set 54. Replacing block 0 (had tag 0000000000000000000000).
+Miss, no valid block with tag 0100001011101011111101 (offset: 0) found in set 55. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0100001011101011111101 (offset: 4) found in set 55.
+Hit, valid block 0 with tag 0100001011101011111101 (offset: 8) found in set 55.
+Hit, valid block 0 with tag 0100001011101011111101 (offset: 12) found in set 55.
+Hit, valid block 0 with tag 0100001011101011111101 (offset: 12) found in set 54.
+Hit, valid block 0 with tag 0100001011101011111101 (offset: 0) found in set 55.
+Hit, valid block 0 with tag 0100001011101011111101 (offset: 4) found in set 55.
+Hit, valid block 0 with tag 0100001011101011111101 (offset: 8) found in set 55.
+Hit, valid block 0 with tag 0100001011101011111101 (offset: 12) found in set 55.
+Miss, no valid block with tag 1111100010011001110000 (offset: 8) found in set 62. Replacing block 0 (had tag 0001010000110111110011). Writing back block 0.
+Hit, valid block 0 with tag 1111100010011001110000 (offset: 12) found in set 62.
+Miss, no valid block with tag 1111100010011001110000 (offset: 0) found in set 63. Replacing block 0 (had tag 1000100111001111010001). Writing back block 0.
+Hit, valid block 0 with tag 1111100010011001110000 (offset: 4) found in set 63.
+Hit, valid block 0 with tag 1111100010011001110000 (offset: 8) found in set 63.
+Hit, valid block 0 with tag 1111100010011001110000 (offset: 8) found in set 62.
+Hit, valid block 0 with tag 1111100010011001110000 (offset: 12) found in set 62.
+Hit, valid block 0 with tag 1111100010011001110000 (offset: 0) found in set 63.
+Hit, valid block 0 with tag 1111100010011001110000 (offset: 4) found in set 63.
+Hit, valid block 0 with tag 1111100010011001110000 (offset: 8) found in set 63.
+Miss, no valid block with tag 1010000100101000111011 (offset: 4) found in set 54. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 1010000100101000111011 (offset: 8) found in set 54.
+Hit, valid block 1 with tag 1010000100101000111011 (offset: 12) found in set 54.
+Miss, no valid block with tag 1010000100101000111011 (offset: 0) found in set 55. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 1010000100101000111011 (offset: 4) found in set 55.
+Hit, valid block 1 with tag 1010000100101000111011 (offset: 4) found in set 54.
+Hit, valid block 1 with tag 1010000100101000111011 (offset: 8) found in set 54.
+Hit, valid block 1 with tag 1010000100101000111011 (offset: 12) found in set 54.
+Hit, valid block 1 with tag 1010000100101000111011 (offset: 0) found in set 55.
+Hit, valid block 1 with tag 1010000100101000111011 (offset: 4) found in set 55.
+Miss, no valid block with tag 0010001011011110001000 (offset: 8) found in set 62. Replacing block 1 (had tag 1111001010011110000000). Writing back block 1.
+Hit, valid block 1 with tag 0010001011011110001000 (offset: 12) found in set 62.
+Miss, no valid block with tag 0010001011011110001000 (offset: 0) found in set 63. Replacing block 1 (had tag 1111001010011110000000).
+Hit, valid block 1 with tag 0010001011011110001000 (offset: 4) found in set 63.
+Hit, valid block 1 with tag 0010001011011110001000 (offset: 8) found in set 63.
+Hit, valid block 1 with tag 0010001011011110001000 (offset: 8) found in set 62.
+Hit, valid block 1 with tag 0010001011011110001000 (offset: 12) found in set 62.
+Hit, valid block 1 with tag 0010001011011110001000 (offset: 0) found in set 63.
+Hit, valid block 1 with tag 0010001011011110001000 (offset: 4) found in set 63.
+Hit, valid block 1 with tag 0010001011011110001000 (offset: 8) found in set 63.
+Miss, no valid block with tag 0011100110111100111001 (offset: 0) found in set 49. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0011100110111100111001 (offset: 4) found in set 49.
+Hit, valid block 0 with tag 0011100110111100111001 (offset: 8) found in set 49.
+Hit, valid block 0 with tag 0011100110111100111001 (offset: 12) found in set 49.
+Miss, no valid block with tag 0011100110111100111001 (offset: 0) found in set 50. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0011100110111100111001 (offset: 0) found in set 49.
+Hit, valid block 0 with tag 0011100110111100111001 (offset: 4) found in set 49.
+Hit, valid block 0 with tag 0011100110111100111001 (offset: 8) found in set 49.
+Hit, valid block 0 with tag 0011100110111100111001 (offset: 12) found in set 49.
+Hit, valid block 1 with tag 0011100110111100111001 (offset: 0) found in set 50.
+Miss, no valid block with tag 0110100101111001001010 (offset: 8) found in set 3. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0110100101111001001010 (offset: 12) found in set 3.
+Miss, no valid block with tag 0110100101111001001010 (offset: 0) found in set 4. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0110100101111001001010 (offset: 4) found in set 4.
+Hit, valid block 0 with tag 0110100101111001001010 (offset: 8) found in set 4.
+Hit, valid block 0 with tag 0110100101111001001010 (offset: 8) found in set 3.
+Hit, valid block 0 with tag 0110100101111001001010 (offset: 12) found in set 3.
+Hit, valid block 0 with tag 0110100101111001001010 (offset: 0) found in set 4.
+Hit, valid block 0 with tag 0110100101111001001010 (offset: 4) found in set 4.
+Hit, valid block 0 with tag 0110100101111001001010 (offset: 8) found in set 4.
+Miss, no valid block with tag 1101000000000110011010 (offset: 8) found in set 36. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1101000000000110011010 (offset: 12) found in set 36.
+Miss, no valid block with tag 1101000000000110011010 (offset: 0) found in set 37. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1101000000000110011010 (offset: 4) found in set 37.
+Hit, valid block 0 with tag 1101000000000110011010 (offset: 8) found in set 37.
+Hit, valid block 0 with tag 1101000000000110011010 (offset: 8) found in set 36.
+Hit, valid block 0 with tag 1101000000000110011010 (offset: 12) found in set 36.
+Hit, valid block 0 with tag 1101000000000110011010 (offset: 0) found in set 37.
+Hit, valid block 0 with tag 1101000000000110011010 (offset: 4) found in set 37.
+Hit, valid block 0 with tag 1101000000000110011010 (offset: 8) found in set 37.
+Miss, no valid block with tag 0101010001110010001000 (offset: 12) found in set 22. Replacing block 0 (had tag 0000000000000000000000).
+Miss, no valid block with tag 0101010001110010001000 (offset: 0) found in set 23. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0101010001110010001000 (offset: 4) found in set 23.
+Hit, valid block 0 with tag 0101010001110010001000 (offset: 8) found in set 23.
+Hit, valid block 0 with tag 0101010001110010001000 (offset: 12) found in set 23.
+Hit, valid block 0 with tag 0101010001110010001000 (offset: 12) found in set 22.
+Hit, valid block 0 with tag 0101010001110010001000 (offset: 0) found in set 23.
+Hit, valid block 0 with tag 0101010001110010001000 (offset: 4) found in set 23.
+Hit, valid block 0 with tag 0101010001110010001000 (offset: 8) found in set 23.
+Hit, valid block 0 with tag 0101010001110010001000 (offset: 12) found in set 23.
+Miss, no valid block with tag 1100111011011010001111 (offset: 4) found in set 15. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1100111011011010001111 (offset: 8) found in set 15.
+Hit, valid block 0 with tag 1100111011011010001111 (offset: 12) found in set 15.
+Miss, no valid block with tag 1100111011011010001111 (offset: 0) found in set 16. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1100111011011010001111 (offset: 4) found in set 16.
+Hit, valid block 0 with tag 1100111011011010001111 (offset: 4) found in set 15.
+Hit, valid block 0 with tag 1100111011011010001111 (offset: 8) found in set 15.
+Hit, valid block 0 with tag 1100111011011010001111 (offset: 12) found in set 15.
+Hit, valid block 0 with tag 1100111011011010001111 (offset: 0) found in set 16.
+Hit, valid block 0 with tag 1100111011011010001111 (offset: 4) found in set 16.
+Miss, no valid block with tag 1100001011011011111001 (offset: 0) found in set 57. Replacing block 1 (had tag 1010010100011100101010).
+Hit, valid block 1 with tag 1100001011011011111001 (offset: 4) found in set 57.
+Hit, valid block 1 with tag 1100001011011011111001 (offset: 8) found in set 57.
+Hit, valid block 1 with tag 1100001011011011111001 (offset: 12) found in set 57.
+Miss, no valid block with tag 1100001011011011111001 (offset: 0) found in set 58. Replacing block 1 (had tag 1011101001101011011101). Writing back block 1.
+Hit, valid block 1 with tag 1100001011011011111001 (offset: 0) found in set 57.
+Hit, valid block 1 with tag 1100001011011011111001 (offset: 4) found in set 57.
+Hit, valid block 1 with tag 1100001011011011111001 (offset: 8) found in set 57.
+Hit, valid block 1 with tag 1100001011011011111001 (offset: 12) found in set 57.
+Hit, valid block 1 with tag 1100001011011011111001 (offset: 0) found in set 58.
+Miss, no valid block with tag 1010111000111101111111 (offset: 12) found in set 20. Replacing block 1 (had tag 0000000000000000000000).
+Miss, no valid block with tag 1010111000111101111111 (offset: 0) found in set 21. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1010111000111101111111 (offset: 4) found in set 21.
+Hit, valid block 0 with tag 1010111000111101111111 (offset: 8) found in set 21.
+Hit, valid block 0 with tag 1010111000111101111111 (offset: 12) found in set 21.
+Hit, valid block 1 with tag 1010111000111101111111 (offset: 12) found in set 20.
+Hit, valid block 0 with tag 1010111000111101111111 (offset: 0) found in set 21.
+Hit, valid block 0 with tag 1010111000111101111111 (offset: 4) found in set 21.
+Hit, valid block 0 with tag 1010111000111101111111 (offset: 8) found in set 21.
+Hit, valid block 0 with tag 1010111000111101111111 (offset: 12) found in set 21.
+Miss, no valid block with tag 1100001010001110010001 (offset: 0) found in set 12. Replacing block 0 (had tag 1001100110101011011101). Writing back block 0.
+Hit, valid block 0 with tag 1100001010001110010001 (offset: 4) found in set 12.
+Hit, valid block 0 with tag 1100001010001110010001 (offset: 8) found in set 12.
+Hit, valid block 0 with tag 1100001010001110010001 (offset: 12) found in set 12.
+Miss, no valid block with tag 1100001010001110010001 (offset: 0) found in set 13. Replacing block 1 (had tag 0101000110100100110110). Writing back block 1.
+Hit, valid block 0 with tag 1100001010001110010001 (offset: 0) found in set 12.
+Hit, valid block 0 with tag 1100001010001110010001 (offset: 4) found in set 12.
+Hit, valid block 0 with tag 1100001010001110010001 (offset: 8) found in set 12.
+Hit, valid block 0 with tag 1100001010001110010001 (offset: 12) found in set 12.
+Hit, valid block 1 with tag 1100001010001110010001 (offset: 0) found in set 13.
+Miss, no valid block with tag 0101101111001100001011 (offset: 4) found in set 17. Replacing block 0 (had tag 0111101100100111111100). Writing back block 0.
+Hit, valid block 0 with tag 0101101111001100001011 (offset: 8) found in set 17.
+Hit, valid block 0 with tag 0101101111001100001011 (offset: 12) found in set 17.
+Miss, no valid block with tag 0101101111001100001011 (offset: 0) found in set 18. Replacing block 0 (had tag 0111101100100111111100). Writing back block 0.
+Hit, valid block 0 with tag 0101101111001100001011 (offset: 4) found in set 18.
+Hit, valid block 0 with tag 0101101111001100001011 (offset: 4) found in set 17.
+Hit, valid block 0 with tag 0101101111001100001011 (offset: 8) found in set 17.
+Hit, valid block 0 with tag 0101101111001100001011 (offset: 12) found in set 17.
+Hit, valid block 0 with tag 0101101111001100001011 (offset: 0) found in set 18.
+Hit, valid block 0 with tag 0101101111001100001011 (offset: 4) found in set 18.
+Miss, no valid block with tag 1111000101000100110110 (offset: 8) found in set 31. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 1111000101000100110110 (offset: 12) found in set 31.
+Miss, no valid block with tag 1111000101000100110110 (offset: 0) found in set 32. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1111000101000100110110 (offset: 4) found in set 32.
+Hit, valid block 0 with tag 1111000101000100110110 (offset: 8) found in set 32.
+Hit, valid block 1 with tag 1111000101000100110110 (offset: 8) found in set 31.
+Hit, valid block 1 with tag 1111000101000100110110 (offset: 12) found in set 31.
+Hit, valid block 0 with tag 1111000101000100110110 (offset: 0) found in set 32.
+Hit, valid block 0 with tag 1111000101000100110110 (offset: 4) found in set 32.
+Hit, valid block 0 with tag 1111000101000100110110 (offset: 8) found in set 32.
+Miss, no valid block with tag 0000110111010100100101 (offset: 8) found in set 10. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0000110111010100100101 (offset: 12) found in set 10.
+Miss, no valid block with tag 0000110111010100100101 (offset: 0) found in set 11. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0000110111010100100101 (offset: 4) found in set 11.
+Hit, valid block 0 with tag 0000110111010100100101 (offset: 8) found in set 11.
+Hit, valid block 0 with tag 0000110111010100100101 (offset: 8) found in set 10.
+Hit, valid block 0 with tag 0000110111010100100101 (offset: 12) found in set 10.
+Hit, valid block 0 with tag 0000110111010100100101 (offset: 0) found in set 11.
+Hit, valid block 0 with tag 0000110111010100100101 (offset: 4) found in set 11.
+Hit, valid block 0 with tag 0000110111010100100101 (offset: 8) found in set 11.
+Miss, no valid block with tag 1010110101000001011111 (offset: 8) found in set 11. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 1010110101000001011111 (offset: 12) found in set 11.
+Miss, no valid block with tag 1010110101000001011111 (offset: 0) found in set 12. Replacing block 1 (had tag 1100100111111110001011). Writing back block 1.
+Hit, valid block 1 with tag 1010110101000001011111 (offset: 4) found in set 12.
+Hit, valid block 1 with tag 1010110101000001011111 (offset: 8) found in set 12.
+Hit, valid block 1 with tag 1010110101000001011111 (offset: 8) found in set 11.
+Hit, valid block 1 with tag 1010110101000001011111 (offset: 12) found in set 11.
+Hit, valid block 1 with tag 1010110101000001011111 (offset: 0) found in set 12.
+Hit, valid block 1 with tag 1010110101000001011111 (offset: 4) found in set 12.
+Hit, valid block 1 with tag 1010110101000001011111 (offset: 8) found in set 12.
+Miss, no valid block with tag 0011010010000000101111 (offset: 4) found in set 23. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 0011010010000000101111 (offset: 8) found in set 23.
+Hit, valid block 1 with tag 0011010010000000101111 (offset: 12) found in set 23.
+Miss, no valid block with tag 0011010010000000101111 (offset: 0) found in set 24. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0011010010000000101111 (offset: 4) found in set 24.
+Hit, valid block 1 with tag 0011010010000000101111 (offset: 4) found in set 23.
+Hit, valid block 1 with tag 0011010010000000101111 (offset: 8) found in set 23.
+Hit, valid block 1 with tag 0011010010000000101111 (offset: 12) found in set 23.
+Hit, valid block 0 with tag 0011010010000000101111 (offset: 0) found in set 24.
+Hit, valid block 0 with tag 0011010010000000101111 (offset: 4) found in set 24.
+Miss, no valid block with tag 0101000101011011100011 (offset: 4) found in set 38. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0101000101011011100011 (offset: 8) found in set 38.
+Hit, valid block 0 with tag 0101000101011011100011 (offset: 12) found in set 38.
+Miss, no valid block with tag 0101000101011011100011 (offset: 0) found in set 39. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 0101000101011011100011 (offset: 4) found in set 39.
+Hit, valid block 0 with tag 0101000101011011100011 (offset: 4) found in set 38.
+Hit, valid block 0 with tag 0101000101011011100011 (offset: 8) found in set 38.
+Hit, valid block 0 with tag 0101000101011011100011 (offset: 12) found in set 38.
+Hit, valid block 0 with tag 0101000101011011100011 (offset: 0) found in set 39.
+Hit, valid block 0 with tag 0101000101011011100011 (offset: 4) found in set 39.
+Miss, no valid block with tag 0100110001000010101011 (offset: 0) found in set 18. Replacing block 1 (had tag 1001010000100000100101). Writing back block 1.
+Hit, valid block 1 with tag 0100110001000010101011 (offset: 4) found in set 18.
+Hit, valid block 1 with tag 0100110001000010101011 (offset: 8) found in set 18.
+Hit, valid block 1 with tag 0100110001000010101011 (offset: 12) found in set 18.
+Miss, no valid block with tag 0100110001000010101011 (offset: 0) found in set 19. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 0100110001000010101011 (offset: 0) found in set 18.
+Hit, valid block 1 with tag 0100110001000010101011 (offset: 4) found in set 18.
+Hit, valid block 1 with tag 0100110001000010101011 (offset: 8) found in set 18.
+Hit, valid block 1 with tag 0100110001000010101011 (offset: 12) found in set 18.
+Hit, valid block 1 with tag 0100110001000010101011 (offset: 0) found in set 19.
+Miss, no valid block with tag 1110000111010100110111 (offset: 12) found in set 4. Replacing block 1 (had tag 0000000000000000000000).
+Miss, no valid block with tag 1110000111010100110111 (offset: 0) found in set 5. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1110000111010100110111 (offset: 4) found in set 5.
+Hit, valid block 0 with tag 1110000111010100110111 (offset: 8) found in set 5.
+Hit, valid block 0 with tag 1110000111010100110111 (offset: 12) found in set 5.
+Hit, valid block 1 with tag 1110000111010100110111 (offset: 12) found in set 4.
+Hit, valid block 0 with tag 1110000111010100110111 (offset: 0) found in set 5.
+Hit, valid block 0 with tag 1110000111010100110111 (offset: 4) found in set 5.
+Hit, valid block 0 with tag 1110000111010100110111 (offset: 8) found in set 5.
+Hit, valid block 0 with tag 1110000111010100110111 (offset: 12) found in set 5.
+Miss, no valid block with tag 1111010000100101011100 (offset: 0) found in set 41. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1111010000100101011100 (offset: 4) found in set 41.
+Hit, valid block 0 with tag 1111010000100101011100 (offset: 8) found in set 41.
+Hit, valid block 0 with tag 1111010000100101011100 (offset: 12) found in set 41.
+Miss, no valid block with tag 1111010000100101011100 (offset: 0) found in set 42. Replacing block 0 (had tag 0000000000000000000000).
+Hit, valid block 0 with tag 1111010000100101011100 (offset: 0) found in set 41.
+Hit, valid block 0 with tag 1111010000100101011100 (offset: 4) found in set 41.
+Hit, valid block 0 with tag 1111010000100101011100 (offset: 8) found in set 41.
+Hit, valid block 0 with tag 1111010000100101011100 (offset: 12) found in set 41.
+Hit, valid block 0 with tag 1111010000100101011100 (offset: 0) found in set 42.
+Miss, no valid block with tag 1011010100110011011000 (offset: 0) found in set 57. Replacing block 0 (had tag 1011101001101011011101). Writing back block 0.
+Hit, valid block 0 with tag 1011010100110011011000 (offset: 4) found in set 57.
+Hit, valid block 0 with tag 1011010100110011011000 (offset: 8) found in set 57.
+Hit, valid block 0 with tag 1011010100110011011000 (offset: 12) found in set 57.
+Miss, no valid block with tag 1011010100110011011000 (offset: 0) found in set 58. Replacing block 0 (had tag 0111101100111010111011). Writing back block 0.
+Hit, valid block 0 with tag 1011010100110011011000 (offset: 0) found in set 57.
+Hit, valid block 0 with tag 1011010100110011011000 (offset: 4) found in set 57.
+Hit, valid block 0 with tag 1011010100110011011000 (offset: 8) found in set 57.
+Hit, valid block 0 with tag 1011010100110011011000 (offset: 12) found in set 57.
+Hit, valid block 0 with tag 1011010100110011011000 (offset: 0) found in set 58.
+Miss, no valid block with tag 1010000101000111100101 (offset: 4) found in set 2. Replacing block 0 (had tag 0111111111000010000010). Writing back block 0.
+Hit, valid block 0 with tag 1010000101000111100101 (offset: 8) found in set 2.
+Hit, valid block 0 with tag 1010000101000111100101 (offset: 12) found in set 2.
+Miss, no valid block with tag 1010000101000111100101 (offset: 0) found in set 3. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 1010000101000111100101 (offset: 4) found in set 3.
+Hit, valid block 0 with tag 1010000101000111100101 (offset: 4) found in set 2.
+Hit, valid block 0 with tag 1010000101000111100101 (offset: 8) found in set 2.
+Hit, valid block 0 with tag 1010000101000111100101 (offset: 12) found in set 2.
+Hit, valid block 1 with tag 1010000101000111100101 (offset: 0) found in set 3.
+Hit, valid block 1 with tag 1010000101000111100101 (offset: 4) found in set 3.
+Miss, no valid block with tag 1101100100011111010111 (offset: 8) found in set 37. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 1101100100011111010111 (offset: 12) found in set 37.
+Miss, no valid block with tag 1101100100011111010111 (offset: 0) found in set 38. Replacing block 1 (had tag 0000000000000000000000).
+Hit, valid block 1 with tag 1101100100011111010111 (offset: 4) found in set 38.
+Hit, valid block 1 with tag 1101100100011111010111 (offset: 8) found in set 38.
+Hit, valid block 1 with tag 1101100100011111010111 (offset: 8) found in set 37.
+Hit, valid block 1 with tag 1101100100011111010111 (offset: 12) found in set 37.
+Hit, valid block 1 with tag 1101100100011111010111 (offset: 0) found in set 38.
+Hit, valid block 1 with tag 1101100100011111010111 (offset: 4) found in set 38.
+Hit, valid block 1 with tag 1101100100011111010111 (offset: 8) found in set 38.
+Number of hits: 400
+Number of misses: 100
+Hit rate: 80.0%

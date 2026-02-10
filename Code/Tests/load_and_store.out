@@ -1,0 +1,5 @@
+Miss, no valid block with tag 000101110111000111111001 (offset: 4) found in set 8. Replacing block 0 (had tag 000000000000000000000000).
+Miss, no valid block with tag 001100101011101111101111 (offset: 4) found in set 4. Replacing block 0 (had tag 000000000000000000000000).
+Number of hits: 0
+Number of misses: 2
+Hit rate: 0.0%
